@@ -134,10 +134,11 @@ nav a.nav-cta:hover{background:#d9a855;color:var(--navy-deep);}
 .price-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;margin-top:2.5rem;align-items:stretch;}
 .tier{background:rgba(255,255,255,.04);border:1px solid rgba(201,147,58,.28);border-radius:6px;padding:1.7rem 1.4rem;display:flex;flex-direction:column;text-align:center;position:relative;}
 .tier .amount{font-size:2rem;font-weight:700;color:#fff;margin:.4rem 0 .2rem;}
+.tier .cta-line{font-size:1.15rem;font-weight:700;color:var(--gold);margin:.4rem 0 .3rem;}
 .tier .per{font-size:.85rem;color:#9FB0C9;margin-bottom:1rem;}
 .tier .what{font-size:.92rem;color:#C7D2E3;flex:1;margin-bottom:1.4rem;}
 .pricing .tier h3{color:#fff;}
-/* FIX: emphasise the £119 Complete Library as best value */
+/* Complete Library emphasis */
 .tier.best{background:rgba(201,147,58,.12);border:2px solid var(--gold);transform:scale(1.03);box-shadow:0 16px 40px rgba(0,0,0,.4);}
 .badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--gold);color:var(--navy-deep);font-size:.72rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:.3rem .9rem;border-radius:3px;white-space:nowrap;}
 .tier .save{color:var(--gold);font-size:.85rem;font-weight:700;}
@@ -298,37 +299,37 @@ blockquote footer{font-size:.85rem;color:#8A97A8;font-style:normal;}
 <!-- ================= PRICING ================= -->
 <section class="pricing">
   <div class="wrap">
-    <span class="eyebrow" style="text-align:center;">Bundles & pricing</span>
+    <span class="eyebrow" style="text-align:center;">Ways to get the manuals</span>
     <h2 style="color:#fff;text-align:center;">One manual — or the whole shelf.</h2>
     <div class="price-grid">
       <div class="tier">
         <h3>Single manual</h3>
-        <div class="amount">£19</div>
+        <div class="cta-line">Start with one</div>
         <div class="per">one PDF, yours for good</div>
         <p class="what">Pick the one your life is asking for. Every manual stands alone.</p>
         <a class="btn btn-ghost" href="#series">Choose your manual</a>
       </div>
       <div class="tier">
         <h3>Themed bundle</h3>
-        <div class="amount">£39</div>
-        <div class="per">three manuals — save £18</div>
+        <div class="cta-line">Choose your path</div>
+        <div class="per">three manuals, one theme</div>
         <p class="what"><b>The Calm Path</b> · Meditation, Breathwork, Slow Life<br><b>The Fresh Start</b> · Habits, Wellness, Primal Fitness<br><b>The Hardest Times</b> · Sobriety, Craft, Grief</p>
         <a class="btn btn-ghost" href="https://payhip.com/CREATEbyCoachall" target="_blank" rel="noopener">Pick a bundle</a>
       </div>
       <!-- FIX: best-value emphasis on the highest-margin product -->
       <div class="tier best">
-        <span class="badge">Best value</span>
+        <span class="badge">The full set</span>
         <h3>Complete Library</h3>
-        <div class="amount">£119</div>
-        <div class="per">all ten manuals <span class="save">— save £71</span></div>
+        <div class="cta-line">Get the whole shelf</div>
+        <div class="per">all ten manuals</div>
         <p class="what">The full framework, every path, every chapter. Buy once, keep forever, work through at your pace.</p>
         <a class="btn btn-gold" href="https://payhip.com/b/vcswj" target="_blank" rel="noopener">Get the Complete Library</a>
       </div>
       <div class="tier">
         <h3>Library + Coaching</h3>
-        <div class="amount">£194</div>
+        <div class="cta-line">Add a session</div>
         <div class="per">all ten manuals + one session</div>
-        <p class="what">The whole shelf, plus an hour with me to point it at your actual life. <span class="save">Session alone is £75.</span></p>
+        <p class="what">The whole shelf, plus an hour with me to point it at your actual life.</p>
         <!-- FIX: direct product link, not the general storefront -->
         <a class="btn btn-ghost" href="https://payhip.com/b/vcswj" target="_blank" rel="noopener">Get Library + Session</a>
       </div>
@@ -457,8 +458,7 @@ document.getElementById('manualGrid').innerHTML = MANUALS.map(m => `
     </div>
     <div class="body">
       <span class="desc">${m[2]}</span>
-      <span class="price">£19</span>
-      <span class="buy">Buy now →</span>
+      <span class="buy">Get this manual →</span>
     </div>
   </a>`).join('');
 
